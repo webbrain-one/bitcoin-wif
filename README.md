@@ -1,3 +1,5 @@
+
+
 # Bitcoin wallet import format
 
 This is a bitcoin mnemonic generator and WIF converter. It is based on the [BIP-0039](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki).
@@ -66,6 +68,6 @@ console.log(wif);
 ## Reference
 
 - [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook/blob/develop/ch05.asciidoc)
-- [Seed Prase to private key](https://bitcoin.stackexchange.com/questions/84116/get-master-private-key-from-bip39-seed)
+- [Seed Phrase to private key](https://bitcoin.stackexchange.com/questions/84116/get-master-private-key-from-bip39-seed)
 - [Private key to wif : github gist](https://gist.github.com/t4sk/ac6f2d607c96156ca15f577290716fcc)
 - [Private key to wif : bitcoin wiki](https://en.bitcoin.it/wiki/Wallet_import_format)
